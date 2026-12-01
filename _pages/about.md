@@ -68,7 +68,8 @@ My full CV is available <a href="/files/Constantin_Auga_CV.pdf" target="_blank" 
 
 - *2023.09 – 2024.09*, **German Aerospace Center (DLR)**, Hamburg, Germany  
   Research Assistant  
-  Built real-time sensor pipelines for ML-based hydrogen-leak localization in hydrogen-powered aviation
+  Built real-time sensor pipelines for ML-based hydrogen-leak localization in hydrogen-powered aviation  
+  Created an interactive 2D and 3D interface that displays hydrogen levels in an aircraft
 
 # 📚 Publications
 

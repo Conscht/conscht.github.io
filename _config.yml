@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Conscht"
-#description              : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. "
+title                    : "Constantin Alexander Auga"
+description              : "MSc student at the Hasso Plattner Institute working on multimodal learning, self-supervised representations, and predictive models of dynamic environments."
 repository               : "https://github.com/Conscht/conscht.github.io"
 
 # google analytics
@@ -20,7 +20,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Conscht"
+  name             : "Constantin Alexander Auga"
   avatar           : "images/profile.jpeg"
   bio              : "Moin."
   location         : "Berlin, Germany"
@@ -28,7 +28,7 @@ author:
   cv               : "/files/Constantin_Auga_CV.pdf"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=INcDsjcAAAAJ"
-  email            :
+  email            : "constantin.auga@student.hpi.uni-potsdam.de"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

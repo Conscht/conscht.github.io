@@ -17,7 +17,7 @@ redirect_from:
 # About Me
 
 
-I am a Master's student in Computer Science at the Hasso Plattner Institute, with an expected graduation in June 2027. Prior to this, I earned my Bachelor's degree in Computer Science from the University of Hamburg.
+I am a Master's student in IT-Systems Engineering at the Hasso Plattner Institute, with an expected graduation in 2027. Prior to this, I earned my Bachelor's degree in Computer Science from the University of Hamburg.
 
 My research spans multimodal model evaluation, generative modeling, and self-supervised learning, with a focus on how models represent information and how those representations support perception, prediction, and world understanding. I am particularly interested in multimodal video learning and predictive models of dynamic environments.
 
@@ -42,14 +42,14 @@ My full CV is available <a href="/files/Constantin_Auga_CV.pdf" target="_blank" 
 
 
 # 🏅 Honors and Awards
-- *2026.03*: Placed **1st** out of more than **370 competitors** in the [Kaggle Jaguar Re-Identification Challenge](https://www.kaggle.com/competitions/jaguar-re-id/leaderboard).
+- *2026.03*: Placed **1st** of **348 teams** (378 participants) in the [Kaggle Jaguar Re-Identification Challenge](https://www.kaggle.com/competitions/jaguar-re-id/leaderboard).
 
 # 📖 Education
 - *2027.02 – 2027.06 (upcoming)*, **University of Technology Sydney (UTS)**, Sydney, Australia<br>
   Selected for an exchange semester
 
-- *2024.10 – 2027.06 (expected)*, **Hasso Plattner Institute**, Potsdam, Germany<br>
-  Master of Science in Computer Science  
+- *2024.10 – 2027 (expected)*, **Hasso Plattner Institute**, Potsdam, Germany<br>
+  Master of Science in IT-Systems Engineering  
   Focus: Computer Vision, Machine Learning, Representation Learning, and Algorithms
 
 - *2021.10 – 2024.09*, **University of Hamburg**, Hamburg, Germany  
@@ -57,13 +57,18 @@ My full CV is available <a href="/files/Constantin_Auga_CV.pdf" target="_blank" 
   Focus: Signal Processing and Computer Vision
 
 # 💻 Experience
+- *Ongoing*, **Master's Thesis: Hearing Beyond the Frame**, Hasso Plattner Institute, Potsdam, Germany  
+  Supervisor: Prof. Gerard de Melo  
+  Investigating when audio provides information beyond vision for predicting future actions
+
 - *2025.09 – Present*, **Max Delbrück Center**, Berlin, Germany  
-  Researcher  
-  Working on CCNNs  
-  Contributing to [aQQua](https://www.aqqua.life/), a tool that helps interpret complex embedding spaces
+  Research Assistant  
+  Developed the interaction interface of [aQQua](https://www.aqqua.life/), a tool for visualizing large-scale foundation models and interpreting their embedding spaces  
+  Evaluated the resolution robustness of continuous convolutional networks (CCNNs) on 2D and 3D data
 
 - *2023.09 – 2024.09*, **German Aerospace Center (DLR)**, Hamburg, Germany  
-  Research Assistant
+  Research Assistant  
+  Built real-time sensor pipelines for ML-based hydrogen-leak localization in hydrogen-powered aviation
 
 # 📚 Publications
 
